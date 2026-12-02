@@ -1,0 +1,133 @@
+|--- pain_behind_the_eyes <= 0.50
+|   |--- red_spots_over_body <= 0.50
+|   |   |--- depression <= 0.50
+|   |   |   |--- redness_of_eyes <= 0.50
+|   |   |   |   |--- receiving_blood_transfusion <= 0.50
+|   |   |   |   |   |--- increased_appetite <= 0.50
+|   |   |   |   |   |   |--- blood_in_sputum <= 0.50
+|   |   |   |   |   |   |   |--- acute_liver_failure <= 0.50
+|   |   |   |   |   |   |   |   |--- mild_fever <= 0.50
+|   |   |   |   |   |   |   |   |   |--- blurred_and_distorted_vision <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- rusty_sputum <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- abnormal_menstruation <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- dark_urine <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- passage_of_gases <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- inflammatory_nails <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- cramps <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- muscle_pain <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- mucoid_sputum <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- swelling_of_stomach <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- family_history <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- acidity <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- toxic_look_(typhos) <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- spotting_urination <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- weakness_in_limbs <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- dizziness <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- knee_pain <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- unsteadiness <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- abdominal_pain <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- high_fever <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pus_filled_pimples <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- weakness_of_one_body_side <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- foul_smell_ofurine <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- dehydration <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- stiff_neck <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- bloody_stool <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- nodal_skin_eruptions <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- breathlessness <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- chills <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- painful_walking <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- vomiting <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: AIDS
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- vomiting >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: (vertigo) Paroymsal  Positional Vertigo
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- painful_walking >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Arthritis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- chills >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Allergy
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- breathlessness >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Heart attack
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- nodal_skin_eruptions >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Fungal infection
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- bloody_stool >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dimorphic hemorrhoids(piles)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- stiff_neck >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Arthritis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- dehydration >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Gastroenteritis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- foul_smell_ofurine >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Urinary tract infection
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- weakness_of_one_body_side >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Paralysis (brain hemorrhage)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pus_filled_pimples >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Acne
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- high_fever >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- patches_in_throat <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Impetigo
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- patches_in_throat >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: AIDS
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- abdominal_pain >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- fatigue <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Chronic cholestasis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- fatigue >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Hepatitis D
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- unsteadiness >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: (vertigo) Paroymsal  Positional Vertigo
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- knee_pain >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Osteoarthristis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- dizziness >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Hypertension
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- weakness_in_limbs >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Cervical spondylosis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- spotting_urination >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Drug Reaction
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- toxic_look_(typhos) >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Typhoid
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- acidity >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: GERD
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- family_history >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Hepatitis C
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- swelling_of_stomach >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Alcoholic hepatitis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- mucoid_sputum >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Bronchial Asthma
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- muscle_pain >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Malaria
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- cramps >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Varicose veins
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- inflammatory_nails >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Psoriasis
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- passage_of_gases >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Peptic ulcer diseae
+|   |   |   |   |   |   |   |   |   |   |   |   |--- dark_urine >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- joint_pain <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Jaundice
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- joint_pain >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Hepatitis D
+|   |   |   |   |   |   |   |   |   |   |   |--- abnormal_menstruation >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Hyperthyroidism
+|   |   |   |   |   |   |   |   |   |   |--- rusty_sputum >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Pneumonia
+|   |   |   |   |   |   |   |   |   |--- blurred_and_distorted_vision >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Hypoglycemia
+|   |   |   |   |   |   |   |   |--- mild_fever >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: hepatitis A
+|   |   |   |   |   |   |   |--- acute_liver_failure >  0.50
+|   |   |   |   |   |   |   |   |--- class: Hepatitis E
+|   |   |   |   |   |   |--- blood_in_sputum >  0.50
+|   |   |   |   |   |   |   |--- class: Tuberculosis
+|   |   |   |   |   |--- increased_appetite >  0.50
+|   |   |   |   |   |   |--- class: Diabetes
+|   |   |   |   |--- receiving_blood_transfusion >  0.50
+|   |   |   |   |   |--- class: Hepatitis B
+|   |   |   |--- redness_of_eyes >  0.50
+|   |   |   |   |--- class: Common Cold
+|   |   |--- depression >  0.50
+|   |   |   |--- lethargy <= 0.50
+|   |   |   |   |--- class: Migraine
+|   |   |   |--- lethargy >  0.50
+|   |   |   |   |--- class: Hypothyroidism
+|   |--- red_spots_over_body >  0.50
+|   |   |--- class: Chicken pox
+|--- pain_behind_the_eyes >  0.50
+|   |--- class: Dengue

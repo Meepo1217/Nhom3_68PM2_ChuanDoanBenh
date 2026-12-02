@@ -1,0 +1,6 @@
+﻿Mo_Hinh,Sieu_Tham_So_Toi_Uu,CV_Macro_F1,Test_Top1_Acc (%),Test_Top3_Acc (%),Test_Macro_F1,So_Ca_Hang2_Bang_0%
+1_BernoulliNB,{'classifier__alpha': 0.001},1.0,100.0,100.0,1.0,0
+2_LogisticRegression,{'classifier__C': 1.0},1.0,100.0,100.0,1.0,0
+3_KNN,"{'classifier__metric': 'manhattan', 'classifier__n_neighbors': 3, 'classifier__weights': 'uniform'}",1.0,100.0,100.0,1.0,60
+5_SoftVoting_NB_LR_KNN,"{'classifier__weights': (1, 1, 1)}",1.0,100.0,100.0,1.0,0
+4_DecisionTree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.7748,63.93,63.93,0.5525,48

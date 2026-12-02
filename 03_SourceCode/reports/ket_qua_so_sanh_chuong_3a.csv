@@ -1,0 +1,4 @@
+﻿Mo_Hinh,Sieu_Tham_So_Toi_Uu,CV_Macro_F1,Test_Top1_Acc (%),Test_Top3_Acc (%),Test_Macro_F1
+BernoulliNB,{'classifier__alpha': 0.001},1.0,100.0,100.0,1.0
+LogisticRegression,{'classifier__C': 1.0},1.0,100.0,100.0,1.0
+SoftVoting_NB_LR,"{'classifier__weights': (1, 1)}",1.0,100.0,100.0,1.0
