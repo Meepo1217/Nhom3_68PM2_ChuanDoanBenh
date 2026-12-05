@@ -1,0 +1,42 @@
+﻿Benh,Recall_top1,Recall_top3,So_lan_bi_du_doan_nham_thanh,Kich_thuoc_ho_so,So_trieu_chung_dac_trung_rieng,Ty_le_trieu_chung_pho_bien (>=5 benh) (%)
+Dengue,0.4,0.55,2,14,1,71.4286
+Hepatitis E,0.4125,0.525,0,13,3,76.9231
+Tuberculosis,0.425,0.6875,2,16,1,62.5
+Hepatitis D,0.4875,0.725,33,9,0,100.0
+Common Cold,0.5875,0.8125,0,17,6,41.1765
+Chronic cholestasis,0.6375,1.0,59,7,0,100.0
+hepatitis A,0.6375,0.6375,3,11,0,81.8182
+Hepatitis B,0.7625,0.775,3,12,3,66.6667
+Typhoid,0.8,0.825,2,11,2,72.7273
+Chicken pox,0.8125,0.95,31,11,0,63.6364
+Cervical spondylosis,0.85,1.0,0,5,1,0.0
+Hypoglycemia,0.8625,0.8625,0,12,4,41.6667
+Alcoholic hepatitis,0.8625,0.9375,0,7,4,42.8571
+Jaundice,0.875,0.9875,25,8,0,87.5
+Pneumonia,0.9125,0.9875,11,11,1,63.6364
+Malaria,0.9125,0.9375,31,8,0,87.5
+Hepatitis C,0.925,1.0,59,6,0,83.3333
+Hyperthyroidism,0.925,0.925,9,11,0,27.2727
+Drug Reaction,0.925,1.0,0,5,1,40.0
+Hypothyroidism,0.9375,0.9375,0,13,6,7.6923
+(vertigo) Paroymsal  Positional Vertigo,0.95,1.0,9,6,2,50.0
+Diabetes,0.95,0.975,6,10,3,10.0
+Peptic ulcer diseae,0.95,1.0,21,6,2,50.0
+Arthritis,1.0,1.0,0,5,1,0.0
+Fungal infection,1.0,1.0,9,4,2,50.0
+GERD,1.0,1.0,2,6,1,50.0
+Gastroenteritis,1.0,1.0,4,4,2,50.0
+Dimorphic hemorrhoids(piles),1.0,1.0,0,5,4,0.0
+Acne,1.0,1.0,0,4,3,25.0
+Allergy,1.0,1.0,16,4,2,25.0
+Bronchial Asthma,1.0,1.0,12,6,1,50.0
+AIDS,1.0,1.0,3,4,3,25.0
+Osteoarthristis,1.0,1.0,0,6,2,16.6667
+Migraine,1.0,1.0,4,9,1,11.1111
+Impetigo,1.0,1.0,7,5,3,40.0
+Hypertension,1.0,1.0,9,5,1,40.0
+Heart attack,1.0,1.0,21,4,0,75.0
+Psoriasis,1.0,1.0,1,6,4,33.3333
+Urinary tract infection,1.0,1.0,0,4,3,0.0
+Paralysis (brain hemorrhage),1.0,1.0,4,4,2,50.0
+Varicose veins,1.0,1.0,2,7,5,14.2857

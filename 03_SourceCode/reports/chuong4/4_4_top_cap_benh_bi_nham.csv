@@ -1,0 +1,31 @@
+﻿Benh_that,Du_doan_nham_thanh,So_lan,Ty_le_nham (%),Jaccard_ho_so,So_trieu_chung_chung,So_trieu_chung_benh_that,So_trieu_chung_benh_du_doan
+Chronic cholestasis,Hepatitis C,20,25.0,0.444,4,7,6
+Hepatitis D,Chronic cholestasis,17,21.25,0.6,6,9,7
+Dengue,Chicken pox,17,21.25,0.389,7,14,11
+Tuberculosis,Heart attack,16,20.0,0.25,4,16,4
+hepatitis A,Hepatitis D,14,17.5,0.667,8,11,9
+Hepatitis E,Hepatitis D,13,16.25,0.692,9,13,9
+Hepatitis D,Hepatitis C,13,16.25,0.5,5,9,6
+Hepatitis E,Hepatitis C,12,15.0,0.357,5,13,6
+Dengue,Malaria,11,13.75,0.375,6,14,8
+hepatitis A,Chronic cholestasis,10,12.5,0.5,6,11,7
+Hepatitis D,Jaundice,10,12.5,0.417,5,9,8
+Typhoid,Malaria,9,11.25,0.462,6,11,8
+Common Cold,Allergy,9,11.25,0.105,2,17,4
+Chronic cholestasis,Peptic ulcer diseae,8,10.0,0.3,3,7,6
+Alcoholic hepatitis,Chronic cholestasis,8,10.0,0.273,3,7,7
+Hepatitis E,Chronic cholestasis,7,8.75,0.429,6,13,7
+Cervical spondylosis,Hypertension,6,15.0,0.25,2,5,5
+Tuberculosis,Chicken pox,6,7.5,0.286,6,16,11
+Jaundice,Chronic cholestasis,6,7.5,0.364,4,8,7
+Hepatitis E,Jaundice,6,7.5,0.4,6,13,8
+Hepatitis E,Peptic ulcer diseae,5,6.25,0.188,3,13,6
+Common Cold,Pneumonia,5,6.25,0.333,7,17,11
+Chicken pox,Impetigo,5,6.25,0.143,2,11,5
+Hepatitis B,Chicken pox,5,6.25,0.278,5,12,11
+Chicken pox,Fungal infection,5,6.25,0.154,2,11,4
+Hepatitis B,Chronic cholestasis,5,6.25,0.357,5,12,7
+Hyperthyroidism,Diabetes,4,5.0,0.235,4,11,10
+Hypothyroidism,Hyperthyroidism,4,5.0,0.2,4,13,11
+Tuberculosis,Pneumonia,4,5.0,0.5,9,16,11
+Hepatitis B,Hepatitis C,4,5.0,0.286,4,12,6

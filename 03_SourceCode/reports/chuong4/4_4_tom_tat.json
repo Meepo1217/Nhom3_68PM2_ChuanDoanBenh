@@ -1,0 +1,26 @@
+{
+  "confusion": {
+    "mo_hinh": "k-NN",
+    "so_mau_danh_gia": 2440,
+    "accuracy_giu2": 0.777,
+    "accuracy_giu3": 0.8951,
+    "top3_giu2": 0.8557,
+    "top3_giu3": 0.95,
+    "so_loi_top1": 400,
+    "ty_le_loi_top1_van_dung_trong_top3 (%)": 40.75,
+    "so_cap_benh_co_nham_lan": 111,
+    "spearman_ty_le_nham_vs_jaccard_ho_so": 0.5824,
+    "jaccard_TB_cac_cap_co_nham": 0.2249,
+    "jaccard_TB_cac_cap_khong_nham": 0.0364,
+    "top10_cap_nham_chiem (%)": 35.75,
+    "doi_chieu_chuong2": {
+      "so_cap_chuong2": 3,
+      "so_cap_chuong2_nam_trong_top30_nham": 3
+    }
+  },
+  "recall_tung_benh": {
+    "spearman_recall_vs_so_trieu_chung_dac_trung": 0.233,
+    "spearman_recall_vs_ty_le_trieu_chung_pho_bien": -0.5713,
+    "spearman_recall_vs_kich_thuoc_ho_so": -0.7799
+  }
+}

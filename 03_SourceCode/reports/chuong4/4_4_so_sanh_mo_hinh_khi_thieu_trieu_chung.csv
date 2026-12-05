@@ -1,0 +1,8 @@
+﻿Mo_hinh,Acc_giu2,Acc_giu3,Top3_giu2,Top3_giu3
+Bernoulli NB,0.3639,0.4992,0.4607,0.5508
+Logistic Regression (softmax),0.4697,0.6607,0.5975,0.8172
+LDA (shrinkage),0.3451,0.4574,0.4221,0.5262
+k-NN,0.777,0.8951,0.8557,0.95
+Decision Tree,0.1918,0.2303,0.2246,0.2598
+Random Forest,0.6426,0.777,0.8303,0.9
+Soft Voting (NB+LR+RF),0.3959,0.5336,0.582,0.7713
