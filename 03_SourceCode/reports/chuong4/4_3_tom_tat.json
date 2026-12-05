@@ -1,0 +1,33 @@
+{
+  "mdi": {
+    "so_trieu_chung_RF_dung (MDI>0)": 131,
+    "so_trieu_chung_DT_dung (MDI>0)": 44,
+    "spearman_MDI_RF_vs_DT": 0.4027,
+    "so_trieu_chung_trung_top20": 8,
+    "ty_trong_top10_RF (%)": 17.87,
+    "ty_trong_top10_DT (%)": 31.18
+  },
+  "permutation": {
+    "so_trieu_chung_PI_RF_sach_>0": 35,
+    "PI_RF_sach_max": 0.0213,
+    "so_trieu_chung_PI_RF_che50_>0": 109,
+    "PI_RF_che50_max": 0.0338,
+    "spearman_MDI_RF_vs_PI_RF_che50": 0.5873,
+    "PI_DT_sach_max": 0.0672
+  },
+  "lien_he_chuong2": {
+    "spearman_MDI_RF_vs_so_benh_chua": 0.5745,
+    "spearman_MDI_RF_vs_tan_suat": 0.7869,
+    "spearman_MDI_RF_vs_severity": -0.0314,
+    "spearman_PI_RF_che50_vs_so_benh_chua": 0.5114
+  },
+  "decision_tree": {
+    "do_sau_cay": 40,
+    "so_la": 45,
+    "so_nut_quyet_dinh": 44,
+    "so_trieu_chung_bat_buoc_TB_moi_la": 1.07,
+    "ty_le_la_chi_can_1_trieu_chung (%)": 91.11,
+    "so_loi_test": 22,
+    "so_loi_do_thieu_trieu_chung_cay_dung_de_nhan_ra_benh_that": 22
+  }
+}

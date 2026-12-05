@@ -1,0 +1,90 @@
+﻿Nguon,Mo_hinh,Benh_that,Du_doan
+Test sạch,Decision Tree,GERD,(vertigo) Paroymsal  Positional Vertigo
+Test sạch,Decision Tree,Chronic cholestasis,(vertigo) Paroymsal  Positional Vertigo
+Test sạch,Decision Tree,Drug Reaction,AIDS
+Test sạch,Decision Tree,Peptic ulcer diseae,Chronic cholestasis
+Test sạch,Decision Tree,AIDS,Impetigo
+Test sạch,Decision Tree,Gastroenteritis,(vertigo) Paroymsal  Positional Vertigo
+Test sạch,Decision Tree,Bronchial Asthma,Hepatitis C
+Test sạch,Decision Tree,Hypertension,AIDS
+Test sạch,Decision Tree,Migraine,Hypoglycemia
+Test sạch,Decision Tree,Cervical spondylosis,Hypertension
+Test sạch,Decision Tree,Paralysis (brain hemorrhage),(vertigo) Paroymsal  Positional Vertigo
+Test sạch,Decision Tree,Hepatitis C,AIDS
+Test sạch,Decision Tree,Hepatitis D,Jaundice
+Test sạch,Decision Tree,Hepatitis E,Hepatitis D
+Test sạch,Decision Tree,Alcoholic hepatitis,Chronic cholestasis
+Test sạch,Decision Tree,Varicose veins,AIDS
+Test sạch,Decision Tree,Hypothyroidism,Migraine
+Test sạch,Decision Tree,Hypoglycemia,(vertigo) Paroymsal  Positional Vertigo
+Test sạch,Decision Tree,Acne,AIDS
+Test sạch,Decision Tree,Urinary tract infection,AIDS
+Test sạch,Decision Tree,Psoriasis,AIDS
+Test sạch,Decision Tree,Impetigo,AIDS
+OOF train,Decision Tree,Fungal infection,Bronchial Asthma
+OOF train,Decision Tree,Allergy,Arthritis
+OOF train,Decision Tree,Allergy,Fungal infection
+OOF train,Decision Tree,Allergy,Fungal infection
+OOF train,Decision Tree,Allergy,Bronchial Asthma
+OOF train,Decision Tree,GERD,Heart attack
+OOF train,Decision Tree,Chronic cholestasis,Bronchial Asthma
+OOF train,Decision Tree,Chronic cholestasis,Jaundice
+OOF train,Decision Tree,Drug Reaction,Urinary tract infection
+OOF train,Decision Tree,Drug Reaction,Fungal infection
+OOF train,Decision Tree,AIDS,Fungal infection
+OOF train,Decision Tree,AIDS,Fungal infection
+OOF train,Decision Tree,Gastroenteritis,Fungal infection
+OOF train,Decision Tree,Gastroenteritis,Bronchial Asthma
+OOF train,Decision Tree,Gastroenteritis,Arthritis
+OOF train,Decision Tree,Bronchial Asthma,AIDS
+OOF train,Decision Tree,Hypertension,Arthritis
+OOF train,Decision Tree,Hypertension,Fungal infection
+OOF train,Decision Tree,Migraine,Hyperthyroidism
+OOF train,Decision Tree,Migraine,GERD
+OOF train,Decision Tree,Cervical spondylosis,Arthritis
+OOF train,Decision Tree,Jaundice,Hepatitis D
+OOF train,Decision Tree,Jaundice,Chronic cholestasis
+OOF train,Decision Tree,Typhoid,(vertigo) Paroymsal  Positional Vertigo
+OOF train,Decision Tree,Typhoid,Chronic cholestasis
+OOF train,Decision Tree,Hepatitis B,Hepatitis D
+OOF train,Decision Tree,Hepatitis C,(vertigo) Paroymsal  Positional Vertigo
+OOF train,Decision Tree,Hepatitis C,Fungal infection
+OOF train,Decision Tree,Hepatitis C,Bronchial Asthma
+OOF train,Decision Tree,Hepatitis D,Chronic cholestasis
+OOF train,Decision Tree,Hepatitis D,Jaundice
+OOF train,Decision Tree,Hepatitis D,Hepatitis C
+OOF train,Decision Tree,Dimorphic hemorrhoids(piles),Fungal infection
+OOF train,Decision Tree,Dimorphic hemorrhoids(piles),Fungal infection
+OOF train,Decision Tree,Dimorphic hemorrhoids(piles),Bronchial Asthma
+OOF train,Decision Tree,Dimorphic hemorrhoids(piles),Arthritis
+OOF train,Decision Tree,Heart attack,Fungal infection
+OOF train,Decision Tree,Heart attack,Arthritis
+OOF train,Decision Tree,Heart attack,Gastroenteritis
+OOF train,Decision Tree,Heart attack,Bronchial Asthma
+OOF train,Decision Tree,Varicose veins,Fungal infection
+OOF train,Decision Tree,Varicose veins,Arthritis
+OOF train,Decision Tree,Hypothyroidism,Hypertension
+OOF train,Decision Tree,Hypothyroidism,Migraine
+OOF train,Decision Tree,Hypothyroidism,Fungal infection
+OOF train,Decision Tree,Hyperthyroidism,Typhoid
+OOF train,Decision Tree,Osteoarthristis,Arthritis
+OOF train,Decision Tree,Osteoarthristis,Arthritis
+OOF train,Decision Tree,Osteoarthristis,Hepatitis D
+OOF train,Decision Tree,Osteoarthristis,Psoriasis
+OOF train,Decision Tree,Arthritis,Bronchial Asthma
+OOF train,Decision Tree,Arthritis,Osteoarthristis
+OOF train,Decision Tree,Arthritis,Fungal infection
+OOF train,Decision Tree,Arthritis,Fungal infection
+OOF train,Decision Tree,(vertigo) Paroymsal  Positional Vertigo,Hepatitis C
+OOF train,Decision Tree,(vertigo) Paroymsal  Positional Vertigo,Bronchial Asthma
+OOF train,Decision Tree,Acne,Fungal infection
+OOF train,Decision Tree,Acne,Bronchial Asthma
+OOF train,Decision Tree,Urinary tract infection,Bronchial Asthma
+OOF train,Decision Tree,Urinary tract infection,Drug Reaction
+OOF train,Decision Tree,Urinary tract infection,Fungal infection
+OOF train,Decision Tree,Psoriasis,Fungal infection
+OOF train,Decision Tree,Psoriasis,Hepatitis D
+OOF train,Decision Tree,Psoriasis,Fungal infection
+OOF train,Decision Tree,Impetigo,AIDS
+OOF train,Decision Tree,Impetigo,Bronchial Asthma
+OOF train,Decision Tree,Impetigo,Fungal infection

@@ -1,0 +1,8 @@
+﻿Mo_hinh,OOF train,Test sạch
+Bernoulli NB,0,0
+Logistic Regression (softmax),0,0
+LDA (shrinkage),0,0
+k-NN,0,0
+Decision Tree,67,22
+Random Forest,0,0
+Soft Voting (NB+LR+RF),0,0

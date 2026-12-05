@@ -1,0 +1,20 @@
+{
+  "so_dong_goc": 4920,
+  "so_dong_trung": 4616,
+  "ty_le_trung (%)": 93.82,
+  "so_ho_so_duy_nhat": 304,
+  "mo_phong_khong_bo_trung__ty_le_dong_test_co_ban_sao_trong_train (%)": 100.0,
+  "test_co_ban_sao_y_het_trong_train (sau khi bo trung)": 0,
+  "jaccard_TB_test_voi_lang_gieng_gan_nhat_train": 0.8556,
+  "jaccard_min_test_voi_lang_gieng_gan_nhat_train": 0.7143,
+  "ty_le_lang_gieng_gan_nhat_cung_nhan (%)": 100.0,
+  "so_ho_so_test_la_tap_con_cua_1_ho_so_train": "48/61",
+  "jaccard_ho_so_benh__cap_giong_nhau_nhat": 0.6923,
+  "jaccard_ho_so_benh__trung_binh_cac_cap": 0.0619,
+  "so_cap_benh_co_jaccard_lon_hon_0.5": 3,
+  "so_trieu_chung_chi_xuat_hien_o_1_benh": 80,
+  "so_benh_co_it_nhat_1_trieu_chung_dac_trung_rieng": 32,
+  "so_benh_tong": 41,
+  "kiem_dinh_hoan_vi_nhan__accuracy_CV_LR": 0.0083,
+  "accuracy_doan_ngau_nhien_ly_thuyet": 0.0244
+}

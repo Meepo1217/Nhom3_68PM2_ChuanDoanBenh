@@ -1,0 +1,247 @@
+﻿Mo_hinh,Nguong,Coverage,Accuracy_tren_phan_tra_loi
+Bernoulli NB,0.0,1.0,0.4934
+Bernoulli NB,0.025,1.0,0.4934
+Bernoulli NB,0.05,1.0,0.4934
+Bernoulli NB,0.075,1.0,0.4934
+Bernoulli NB,0.1,1.0,0.4934
+Bernoulli NB,0.125,1.0,0.4934
+Bernoulli NB,0.15,1.0,0.4934
+Bernoulli NB,0.175,1.0,0.4934
+Bernoulli NB,0.2,1.0,0.4934
+Bernoulli NB,0.225,0.9918,0.4975
+Bernoulli NB,0.25,0.9541,0.5155
+Bernoulli NB,0.275,0.8852,0.5463
+Bernoulli NB,0.3,0.8836,0.5473
+Bernoulli NB,0.325,0.8836,0.5473
+Bernoulli NB,0.35,0.882,0.5483
+Bernoulli NB,0.375,0.8754,0.5524
+Bernoulli NB,0.4,0.8639,0.5598
+Bernoulli NB,0.425,0.8541,0.5662
+Bernoulli NB,0.45,0.8443,0.5728
+Bernoulli NB,0.475,0.8344,0.5796
+Bernoulli NB,0.5,0.8197,0.59
+Bernoulli NB,0.525,0.8082,0.5984
+Bernoulli NB,0.55,0.7984,0.6037
+Bernoulli NB,0.575,0.7869,0.6104
+Bernoulli NB,0.6,0.7705,0.6213
+Bernoulli NB,0.625,0.7639,0.6266
+Bernoulli NB,0.65,0.7262,0.6591
+Bernoulli NB,0.675,0.7148,0.6628
+Bernoulli NB,0.7,0.7033,0.6667
+Bernoulli NB,0.725,0.6951,0.6722
+Bernoulli NB,0.75,0.6639,0.6815
+Bernoulli NB,0.775,0.6525,0.6884
+Bernoulli NB,0.8,0.6459,0.6904
+Bernoulli NB,0.825,0.6049,0.7371
+Bernoulli NB,0.85,0.5607,0.7661
+Bernoulli NB,0.875,0.5492,0.7791
+Bernoulli NB,0.9,0.5279,0.7981
+Bernoulli NB,0.925,0.5164,0.8
+Bernoulli NB,0.95,0.4656,0.8063
+Bernoulli NB,0.975,0.4131,0.8571
+Bernoulli NB,1.0,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.0,1.0,0.5016
+Bernoulli NB + hiệu chuẩn sigmoid,0.025,1.0,0.5016
+Bernoulli NB + hiệu chuẩn sigmoid,0.05,1.0,0.5016
+Bernoulli NB + hiệu chuẩn sigmoid,0.075,0.9475,0.5294
+Bernoulli NB + hiệu chuẩn sigmoid,0.1,0.8836,0.5677
+Bernoulli NB + hiệu chuẩn sigmoid,0.125,0.8705,0.5763
+Bernoulli NB + hiệu chuẩn sigmoid,0.15,0.8574,0.5793
+Bernoulli NB + hiệu chuẩn sigmoid,0.175,0.8459,0.5853
+Bernoulli NB + hiệu chuẩn sigmoid,0.2,0.8246,0.5964
+Bernoulli NB + hiệu chuẩn sigmoid,0.225,0.7902,0.612
+Bernoulli NB + hiệu chuẩn sigmoid,0.25,0.7475,0.6338
+Bernoulli NB + hiệu chuẩn sigmoid,0.275,0.7246,0.6516
+Bernoulli NB + hiệu chuẩn sigmoid,0.3,0.6918,0.6801
+Bernoulli NB + hiệu chuẩn sigmoid,0.325,0.6721,0.6878
+Bernoulli NB + hiệu chuẩn sigmoid,0.35,0.6279,0.7232
+Bernoulli NB + hiệu chuẩn sigmoid,0.375,0.6016,0.7466
+Bernoulli NB + hiệu chuẩn sigmoid,0.4,0.5574,0.7853
+Bernoulli NB + hiệu chuẩn sigmoid,0.425,0.5262,0.8069
+Bernoulli NB + hiệu chuẩn sigmoid,0.45,0.5098,0.8167
+Bernoulli NB + hiệu chuẩn sigmoid,0.475,0.5066,0.822
+Bernoulli NB + hiệu chuẩn sigmoid,0.5,0.4705,0.8432
+Bernoulli NB + hiệu chuẩn sigmoid,0.525,0.441,0.8625
+Bernoulli NB + hiệu chuẩn sigmoid,0.55,0.4049,0.8988
+Bernoulli NB + hiệu chuẩn sigmoid,0.575,0.3574,0.9725
+Bernoulli NB + hiệu chuẩn sigmoid,0.6,0.0689,0.9524
+Bernoulli NB + hiệu chuẩn sigmoid,0.625,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.65,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.675,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.7,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.725,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.75,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.775,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.8,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.825,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.85,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.875,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.9,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.925,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.95,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,0.975,0.0,
+Bernoulli NB + hiệu chuẩn sigmoid,1.0,0.0,
+Logistic Regression (softmax),0.0,1.0,0.6459
+Logistic Regression (softmax),0.025,1.0,0.6459
+Logistic Regression (softmax),0.05,0.9934,0.6502
+Logistic Regression (softmax),0.075,0.9,0.6703
+Logistic Regression (softmax),0.1,0.7131,0.777
+Logistic Regression (softmax),0.125,0.577,0.8807
+Logistic Regression (softmax),0.15,0.5049,0.8994
+Logistic Regression (softmax),0.175,0.4557,0.9209
+Logistic Regression (softmax),0.2,0.423,0.9302
+Logistic Regression (softmax),0.225,0.3557,0.977
+Logistic Regression (softmax),0.25,0.3311,0.9802
+Logistic Regression (softmax),0.275,0.2967,0.9945
+Logistic Regression (softmax),0.3,0.2656,1.0
+Logistic Regression (softmax),0.325,0.2508,1.0
+Logistic Regression (softmax),0.35,0.2016,1.0
+Logistic Regression (softmax),0.375,0.1885,1.0
+Logistic Regression (softmax),0.4,0.1377,1.0
+Logistic Regression (softmax),0.425,0.1328,1.0
+Logistic Regression (softmax),0.45,0.1115,1.0
+Logistic Regression (softmax),0.475,0.0918,1.0
+Logistic Regression (softmax),0.5,0.0557,1.0
+Logistic Regression (softmax),0.525,0.0295,1.0
+Logistic Regression (softmax),0.55,0.0295,1.0
+Logistic Regression (softmax),0.575,0.0295,1.0
+Logistic Regression (softmax),0.6,0.018,1.0
+Logistic Regression (softmax),0.625,0.0033,1.0
+Logistic Regression (softmax),0.65,0.0,
+Logistic Regression (softmax),0.675,0.0,
+Logistic Regression (softmax),0.7,0.0,
+Logistic Regression (softmax),0.725,0.0,
+Logistic Regression (softmax),0.75,0.0,
+Logistic Regression (softmax),0.775,0.0,
+Logistic Regression (softmax),0.8,0.0,
+Logistic Regression (softmax),0.825,0.0,
+Logistic Regression (softmax),0.85,0.0,
+Logistic Regression (softmax),0.875,0.0,
+Logistic Regression (softmax),0.9,0.0,
+Logistic Regression (softmax),0.925,0.0,
+Logistic Regression (softmax),0.95,0.0,
+Logistic Regression (softmax),0.975,0.0,
+Logistic Regression (softmax),1.0,0.0,
+LDA (shrinkage),0.0,1.0,0.4541
+LDA (shrinkage),0.025,1.0,0.4541
+LDA (shrinkage),0.05,1.0,0.4541
+LDA (shrinkage),0.075,1.0,0.4541
+LDA (shrinkage),0.1,1.0,0.4541
+LDA (shrinkage),0.125,1.0,0.4541
+LDA (shrinkage),0.15,1.0,0.4541
+LDA (shrinkage),0.175,1.0,0.4541
+LDA (shrinkage),0.2,1.0,0.4541
+LDA (shrinkage),0.225,1.0,0.4541
+LDA (shrinkage),0.25,1.0,0.4541
+LDA (shrinkage),0.275,1.0,0.4541
+LDA (shrinkage),0.3,1.0,0.4541
+LDA (shrinkage),0.325,1.0,0.4541
+LDA (shrinkage),0.35,1.0,0.4541
+LDA (shrinkage),0.375,1.0,0.4541
+LDA (shrinkage),0.4,1.0,0.4541
+LDA (shrinkage),0.425,1.0,0.4541
+LDA (shrinkage),0.45,1.0,0.4541
+LDA (shrinkage),0.475,1.0,0.4541
+LDA (shrinkage),0.5,1.0,0.4541
+LDA (shrinkage),0.525,1.0,0.4541
+LDA (shrinkage),0.55,1.0,0.4541
+LDA (shrinkage),0.575,0.9984,0.4532
+LDA (shrinkage),0.6,0.9984,0.4532
+LDA (shrinkage),0.625,0.9984,0.4532
+LDA (shrinkage),0.65,0.9902,0.457
+LDA (shrinkage),0.675,0.9508,0.4759
+LDA (shrinkage),0.7,0.941,0.4808
+LDA (shrinkage),0.725,0.9295,0.4868
+LDA (shrinkage),0.75,0.9148,0.4946
+LDA (shrinkage),0.775,0.9066,0.4991
+LDA (shrinkage),0.8,0.8918,0.5074
+LDA (shrinkage),0.825,0.8787,0.5149
+LDA (shrinkage),0.85,0.8738,0.5178
+LDA (shrinkage),0.875,0.8721,0.5188
+LDA (shrinkage),0.9,0.8574,0.5277
+LDA (shrinkage),0.925,0.8426,0.535
+LDA (shrinkage),0.95,0.8311,0.5424
+LDA (shrinkage),0.975,0.8279,0.5426
+LDA (shrinkage),1.0,0.2328,0.9437
+Random Forest,0.0,1.0,0.7787
+Random Forest,0.025,1.0,0.7787
+Random Forest,0.05,1.0,0.7787
+Random Forest,0.075,0.9902,0.7848
+Random Forest,0.1,0.9393,0.8063
+Random Forest,0.125,0.8393,0.8711
+Random Forest,0.15,0.659,0.9154
+Random Forest,0.175,0.4984,0.9441
+Random Forest,0.2,0.4115,0.9522
+Random Forest,0.225,0.3,0.9508
+Random Forest,0.25,0.1787,1.0
+Random Forest,0.275,0.1,1.0
+Random Forest,0.3,0.0787,1.0
+Random Forest,0.325,0.0475,1.0
+Random Forest,0.35,0.0262,1.0
+Random Forest,0.375,0.0066,1.0
+Random Forest,0.4,0.0033,1.0
+Random Forest,0.425,0.0,
+Random Forest,0.45,0.0,
+Random Forest,0.475,0.0,
+Random Forest,0.5,0.0,
+Random Forest,0.525,0.0,
+Random Forest,0.55,0.0,
+Random Forest,0.575,0.0,
+Random Forest,0.6,0.0,
+Random Forest,0.625,0.0,
+Random Forest,0.65,0.0,
+Random Forest,0.675,0.0,
+Random Forest,0.7,0.0,
+Random Forest,0.725,0.0,
+Random Forest,0.75,0.0,
+Random Forest,0.775,0.0,
+Random Forest,0.8,0.0,
+Random Forest,0.825,0.0,
+Random Forest,0.85,0.0,
+Random Forest,0.875,0.0,
+Random Forest,0.9,0.0,
+Random Forest,0.925,0.0,
+Random Forest,0.95,0.0,
+Random Forest,0.975,0.0,
+Random Forest,1.0,0.0,
+Soft Voting (NB+LR+RF),0.0,1.0,0.5311
+Soft Voting (NB+LR+RF),0.025,1.0,0.5311
+Soft Voting (NB+LR+RF),0.05,1.0,0.5311
+Soft Voting (NB+LR+RF),0.075,1.0,0.5311
+Soft Voting (NB+LR+RF),0.1,0.9951,0.5338
+Soft Voting (NB+LR+RF),0.125,0.9197,0.5686
+Soft Voting (NB+LR+RF),0.15,0.8967,0.5631
+Soft Voting (NB+LR+RF),0.175,0.8803,0.5717
+Soft Voting (NB+LR+RF),0.2,0.859,0.5859
+Soft Voting (NB+LR+RF),0.225,0.8213,0.6048
+Soft Voting (NB+LR+RF),0.25,0.7787,0.6253
+Soft Voting (NB+LR+RF),0.275,0.7246,0.6652
+Soft Voting (NB+LR+RF),0.3,0.7016,0.6799
+Soft Voting (NB+LR+RF),0.325,0.6574,0.7207
+Soft Voting (NB+LR+RF),0.35,0.6066,0.7649
+Soft Voting (NB+LR+RF),0.375,0.5492,0.8269
+Soft Voting (NB+LR+RF),0.4,0.5016,0.8725
+Soft Voting (NB+LR+RF),0.425,0.4541,0.9242
+Soft Voting (NB+LR+RF),0.45,0.4082,0.9478
+Soft Voting (NB+LR+RF),0.475,0.3508,0.986
+Soft Voting (NB+LR+RF),0.5,0.2803,1.0
+Soft Voting (NB+LR+RF),0.525,0.2197,1.0
+Soft Voting (NB+LR+RF),0.55,0.1098,1.0
+Soft Voting (NB+LR+RF),0.575,0.0754,1.0
+Soft Voting (NB+LR+RF),0.6,0.0279,1.0
+Soft Voting (NB+LR+RF),0.625,0.0115,1.0
+Soft Voting (NB+LR+RF),0.65,0.0,
+Soft Voting (NB+LR+RF),0.675,0.0,
+Soft Voting (NB+LR+RF),0.7,0.0,
+Soft Voting (NB+LR+RF),0.725,0.0,
+Soft Voting (NB+LR+RF),0.75,0.0,
+Soft Voting (NB+LR+RF),0.775,0.0,
+Soft Voting (NB+LR+RF),0.8,0.0,
+Soft Voting (NB+LR+RF),0.825,0.0,
+Soft Voting (NB+LR+RF),0.85,0.0,
+Soft Voting (NB+LR+RF),0.875,0.0,
+Soft Voting (NB+LR+RF),0.9,0.0,
+Soft Voting (NB+LR+RF),0.925,0.0,
+Soft Voting (NB+LR+RF),0.95,0.0,
+Soft Voting (NB+LR+RF),0.975,0.0,
+Soft Voting (NB+LR+RF),1.0,0.0,

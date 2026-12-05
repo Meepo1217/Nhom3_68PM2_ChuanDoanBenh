@@ -1,0 +1,9 @@
+﻿key,Mo_hinh,NestedCV_MacroF1,NestedCV_LogLoss,NestedCV_Top1_che50,Test_Top1_giu_2-3_trieu_chung,Test_Top3_giu_2-3_trieu_chung,Test_Top3_them_2_nhieu,Hang_TB
+knn,k-NN,0.9963,0.0048,0.9343,0.8217,0.8975,1.0,2.825
+lr,Logistic Regression (softmax),1.0,0.4088,0.8952,0.5537,0.6951,1.0,3.125
+rf,Random Forest,1.0,0.6992,0.9035,0.7049,0.8508,0.9992,3.4
+voting,Soft Voting (NB+LR+RF),1.0,0.309,0.7615,0.4631,0.6758,1.0,3.6
+lda,LDA (shrinkage),1.0,0.0,0.7553,0.4033,0.477,1.0,4.275
+nb,Bernoulli NB,1.0,0.0004,0.745,0.432,0.5102,1.0,4.3
+dt,Decision Tree,0.6609,9.589,0.3893,0.2127,0.2434,0.5369,7.175
+dummy,Dummy (đoán lớp phổ biến),0.0016,33.4016,0.0329,0.0328,0.082,0.082,8.2

@@ -1,0 +1,38 @@
+{
+  "dummy": {
+    "classifier__strategy": "most_frequent"
+  },
+  "nb": {
+    "classifier__alpha": 0.1
+  },
+  "lr": {
+    "classifier__C": 1.0
+  },
+  "lda": {
+    "classifier__shrinkage": "auto"
+  },
+  "knn": {
+    "classifier__metric": "cosine",
+    "classifier__n_neighbors": 5,
+    "classifier__weights": "distance"
+  },
+  "dt": {
+    "classifier__ccp_alpha": 0.0,
+    "classifier__criterion": "gini",
+    "classifier__max_depth": null,
+    "classifier__min_samples_leaf": 2
+  },
+  "rf": {
+    "classifier__max_depth": 15,
+    "classifier__max_features": "sqrt",
+    "classifier__min_samples_leaf": 1,
+    "classifier__n_estimators": 200
+  },
+  "voting": {
+    "classifier__weights": [
+      1,
+      1,
+      1
+    ]
+  }
+}

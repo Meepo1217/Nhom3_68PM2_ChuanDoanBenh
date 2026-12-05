@@ -1,0 +1,95 @@
+﻿Mo_hinh,params,mean_test_score,std_test_score,rank_test_score
+Dummy (đoán lớp phổ biến),{'classifier__strategy': 'most_frequent'},0.0011754334410813989,0.0,1
+Bernoulli NB,{'classifier__alpha': 0.1},1.0,0.0,1
+Bernoulli NB,{'classifier__alpha': 0.5},0.924119241192412,0.04257934693997094,2
+Bernoulli NB,{'classifier__alpha': 1.0},0.8272938443670151,0.07320894478698166,3
+Logistic Regression (softmax),{'classifier__C': 0.01},0.23645996397852176,0.02071876833897744,5
+Logistic Regression (softmax),{'classifier__C': 0.1},0.8756484707704221,0.047520774617147904,4
+Logistic Regression (softmax),{'classifier__C': 1.0},1.0,0.0,1
+Logistic Regression (softmax),{'classifier__C': 5.0},1.0,0.0,1
+Logistic Regression (softmax),{'classifier__C': 10.0},1.0,0.0,1
+LDA (shrinkage),{'classifier__shrinkage': 'auto'},1.0,0.0,1
+LDA (shrinkage),{'classifier__shrinkage': 0.1},0.9428571428571427,0.026167911524849895,4
+LDA (shrinkage),{'classifier__shrinkage': 0.3},0.9859078590785907,0.01992929681392983,3
+LDA (shrinkage),{'classifier__shrinkage': 0.6},1.0,0.0,1
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 3, 'classifier__weights': 'uniform'}",0.9956639566395665,0.006132091327362985,2
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 3, 'classifier__weights': 'distance'}",0.9956639566395665,0.006132091327362985,2
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 5, 'classifier__weights': 'uniform'}",0.9150212930700735,0.03447271517962056,5
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 5, 'classifier__weights': 'distance'}",0.9961285327138986,0.005475081542288361,1
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 7, 'classifier__weights': 'uniform'}",0.7979481223383663,0.05216856397012569,6
+k-NN,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 7, 'classifier__weights': 'distance'}",0.992257065427797,0.010950163084576877,4
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 1}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 2}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 3}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 1}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 2}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 3}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 1}",0.7317579439530659,0.021189061980949445,7
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 2}",0.7317579439530659,0.021189061980949445,7
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 3}",0.7272521516423955,0.01805952709905407,11
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1}",0.7681571815718157,0.003957522101901323,3
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.7747773906310491,0.0012901341620558734,1
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 3}",0.7349176568688764,0.009497353977399904,5
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 1}",0.5965469489859733,0.009839000552198964,13
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 1}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 2}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 3}",0.38007323417715777,0.024374233424052528,43
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 1}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 2}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 3}",0.5835349474373864,0.02638265975676802,15
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 1}",0.7317579439530659,0.021189061980949445,7
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 2}",0.7317579439530659,0.021189061980949445,7
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 3}",0.7272521516423955,0.01805952709905407,11
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1}",0.7681571815718157,0.003957522101901323,3
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.7721905465807904,0.0023736009034561727,2
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 3}",0.7349176568688764,0.009497353977399904,5
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 1}",0.5965469489859733,0.009839000552198964,13
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 15, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 25, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': 35, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1}",0.5760549748354626,0.03130953277042126,21
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.5608535998779901,0.02437214801012274,27
+Decision Tree,"{'classifier__ccp_alpha': 0.005, 'classifier__criterion': 'entropy', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 3}",0.5583589533374326,0.028733808484416763,35
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",0.9956639566395665,0.006132091327362985,16
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",0.9913279132791328,0.006132091327362984,19
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",0.9956639566395665,0.006132091327362985,16
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",0.9956639566395665,0.006132091327362985,16
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",0.9874564459930314,0.010057472942240487,24
+Random Forest,"{'classifier__max_depth': 15, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",0.9961285327138986,0.005475081542288361,15
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",0.9898373983739838,0.014372089048507076,22
+Random Forest,"{'classifier__max_depth': 25, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",0.9907084785133565,0.013140195701492222,20
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,1
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}",0.9898373983739838,0.014372089048507076,22
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 200}",0.9907084785133565,0.013140195701492222,20
+Soft Voting (NB+LR+RF),"{'classifier__weights': (1, 1, 1)}",1.0,0.0,1
+Soft Voting (NB+LR+RF),"{'classifier__weights': (1, 2, 2)}",1.0,0.0,1
+Soft Voting (NB+LR+RF),"{'classifier__weights': (1, 2, 1)}",1.0,0.0,1

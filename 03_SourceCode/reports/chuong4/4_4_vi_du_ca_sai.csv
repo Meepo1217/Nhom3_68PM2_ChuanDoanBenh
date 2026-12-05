@@ -1,0 +1,9 @@
+﻿Trieu_chung_nhap,Benh_that,Top3_du_doan,Dung_trong_top3
+"nausea, yellowish_skin",Chronic cholestasis,Hepatitis C (0.63); Chronic cholestasis (0.37); Urinary tract infection (0.00),True
+"diarrhoea, vomiting",Malaria,Gastroenteritis (0.58); Malaria (0.42); Urinary tract infection (0.00),True
+"red_spots_over_body, skin_rash",Dengue,Chicken pox (1.00); Varicose veins (0.00); Urinary tract infection (0.00),False
+"chills, nausea",Typhoid,Malaria (1.00); Varicose veins (0.00); Urinary tract infection (0.00),False
+"dark_urine, joint_pain",hepatitis A,Hepatitis D (1.00); Varicose veins (0.00); Urinary tract infection (0.00),False
+"loss_of_appetite, yellowing_of_eyes",Hepatitis D,Hepatitis C (0.63); Chronic cholestasis (0.37); Urinary tract infection (0.00),False
+"vomiting, yellowish_skin",Hepatitis D,Chronic cholestasis (0.80); Alcoholic hepatitis (0.20); Urinary tract infection (0.00),False
+"joint_pain, vomiting",Hepatitis E,Hepatitis D (1.00); Varicose veins (0.00); Urinary tract infection (0.00),False

@@ -1,0 +1,22 @@
+﻿Mo_hinh,Kich_ban,Accuracy,Top-3,Log Loss,Brier,ECE,XS_hang1_TB,XS_hang1_TB_khi_sai
+Bernoulli NB,OOF train (sạch),1.0,1.0,0.0005,0.0001,0.0005,0.9995,
+Bernoulli NB,Test (sạch),1.0,1.0,0.0002,0.0,0.0002,0.9998,
+Bernoulli NB,Test giữ 3 triệu chứng,0.4934,0.5672,6.8816,0.7648,0.2968,0.7902,0.6387
+Logistic Regression (softmax),OOF train (sạch),1.0,1.0,0.409,0.1303,0.3133,0.6867,
+Logistic Regression (softmax),Test (sạch),1.0,1.0,0.2961,0.084,0.238,0.762,
+Logistic Regression (softmax),Test giữ 3 triệu chứng,0.6459,0.8066,2.0599,0.7036,0.4313,0.2146,0.1079
+LDA (shrinkage),OOF train (sạch),1.0,1.0,0.0,0.0,0.0,1.0,
+LDA (shrinkage),Test (sạch),1.0,1.0,0.0,0.0,0.0,1.0,
+LDA (shrinkage),Test giữ 3 triệu chứng,0.4541,0.5262,15.6957,1.0308,0.5071,0.9598,0.9282
+Random Forest,OOF train (sạch),1.0,1.0,0.6981,0.262,0.4523,0.5477,
+Random Forest,Test (sạch),1.0,1.0,0.671,0.2484,0.4267,0.5733,
+Random Forest,Test giữ 3 triệu chứng,0.7787,0.8984,1.9441,0.7182,0.5891,0.1896,0.1328
+Soft Voting (NB+LR+RF),OOF train (sạch),1.0,1.0,0.3093,0.0839,0.2554,0.7446,
+Soft Voting (NB+LR+RF),Test (sạch),1.0,1.0,0.2644,0.0676,0.2216,0.7784,
+Soft Voting (NB+LR+RF),Test giữ 3 triệu chứng,0.5311,0.7869,1.7879,0.6231,0.2369,0.3826,0.2806
+QDA (shrinkage auto),OOF train (sạch),0.9918,1.0,0.1041,0.0155,0.0079,0.9997,0.9711
+QDA (shrinkage auto),Test (sạch),1.0,1.0,0.0001,0.0,0.0001,0.9999,
+QDA (shrinkage auto),Test giữ 3 triệu chứng,0.4148,0.4607,18.6371,0.994,0.4194,0.8341,0.719
+Bernoulli NB + hiệu chuẩn sigmoid,OOF train (sạch),1.0,1.0,0.6539,0.2362,0.4799,0.5201,
+Bernoulli NB + hiệu chuẩn sigmoid,Test (sạch),1.0,1.0,0.506,0.1617,0.397,0.603,
+Bernoulli NB + hiệu chuẩn sigmoid,Test giữ 3 triệu chứng,0.5016,0.559,2.3172,0.6559,0.1626,0.4093,0.2835

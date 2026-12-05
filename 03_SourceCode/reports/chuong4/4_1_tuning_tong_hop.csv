@@ -1,0 +1,9 @@
+﻿Mo_hinh,Ho,So_to_hop_thu,Sieu_tham_so_tot_nhat,CV_Macro_F1_tot_nhat,Std,So_to_hop_dat_diem_toi_da,Thoi_gian_tuning (s)
+Dummy (đoán lớp phổ biến),Baseline,1,{'classifier__strategy': 'most_frequent'},0.0012,0.0,1,0.21
+Bernoulli NB,Xác suất,3,{'classifier__alpha': 0.1},1.0,0.0,1,0.46
+Logistic Regression (softmax),Tuyến tính,5,{'classifier__C': 1.0},1.0,0.0,3,1.19
+LDA (shrinkage),Tuyến tính/xác suất,4,{'classifier__shrinkage': 'auto'},1.0,0.0,2,1.27
+k-NN,Lân cận,6,"{'classifier__metric': 'cosine', 'classifier__n_neighbors': 5, 'classifier__weights': 'distance'}",0.9961,0.0055,1,0.88
+Decision Tree,Cây,48,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'gini', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2}",0.7748,0.0013,1,4.82
+Random Forest,Ensemble cây,24,"{'classifier__max_depth': 15, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}",1.0,0.0,14,35.58
+Soft Voting (NB+LR+RF),Ensemble hỗn hợp,3,"{'classifier__weights': (1, 1, 1)}",1.0,0.0,3,7.81
